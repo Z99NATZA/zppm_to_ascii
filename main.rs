@@ -1,6 +1,6 @@
 fn main() {
     let chars = b" .:-+*#%@";
-    let path = "images/_01.ppm";
+    let path = "images/_02.ppm";
     let content = std::fs::read_to_string(path).unwrap();
     let mut parts = content.split_whitespace();
 
